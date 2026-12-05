@@ -58,3 +58,10 @@
                     a = a1+a2;
                     return a; // sẽ kết thúc phương thức tức public và trả 1 kết quả về a rồi sẽ dùng a cho phương thức khác được
                 }*/
+/*OOPS:
+        - Có 2: lớp và đổi tượng
+                đối tượng cụ thể lớp 
+        nếu có dấu + : public
+                   - : private
+        Hàm khởi tạo(Constructor): 
+ */
