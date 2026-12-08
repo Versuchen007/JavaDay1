@@ -29,12 +29,17 @@
                 case 2: 
                         System.out.print(t ? 29 : 28);
                         break;
-                        default:()*/
+                        default:()
+                                break;*/
         
 /* in ra 1 tab ngoai may tinh
         import javax.swing.JOptionPane
-        OptionPane.showInputDialog()
-        System.exit(0)*/ 
+        JOptionPane.showMessageDialog() - tra ra man hinh tab
+        JOptionPane.showInputDialog() - Nhap cho String
+        int a = Integer.parseInt(JOptionPane.showInputDialog()) - Nhap cho Int co String ben trong
+        double a = Double.parseDouble(JOptionPane.showInputDialog())) - Nhap double co String ben trong
+        System.exit(0)
+        Luu y JOptionPane tra ra String*/ 
 
 /*Vòng lặp: 
         do-while lap truoc kiem tra sau
@@ -58,10 +63,19 @@
                     a = a1+a2;
                     return a; // sẽ kết thúc phương thức tức public và trả 1 kết quả về a rồi sẽ dùng a cho phương thức khác được
                 }*/
+
 /*OOPS:
         - Có 2: lớp và đổi tượng
                 đối tượng cụ thể lớp 
         nếu có dấu + : public
                    - : private
-        Hàm khởi tạo(Constructor): 
- */
+        Hàm khởi tạo(Constructor): */
+
+/*      import java.util.Random
+        Random rd = new random()
+        int a = rd.nextInt(de 1 so hoac de trong) + int
+        vi neu rd.nextInt(2) +1 thi co 3 mat xuc xac*/
+
+/*      String a = "ok" 
+        a.equals("ok") - voi a la chữ mẫu để so sánh, "ok" chữ cần so sánh
+        so sanh 2 tu giong nhau, chu hoa, vi tri chu, do dai*/
